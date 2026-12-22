@@ -1,0 +1,13 @@
+[Unit]
+Description=Arrow shown during three-finger swipes
+PartOf=graphical-session.target
+After=graphical-session.target
+
+[Service]
+Environment=GDK_BACKEND=wayland
+ExecStart=/usr/local/bin/three-finger-swipe-overlay
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target
