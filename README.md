@@ -123,3 +123,7 @@ Reading a touchpad needs access to Linux input devices, which normally includes 
 - Only this one service gets the access. Your user account is **not** added to the `input` group.
 - The service may open only your touchpad, not the keyboard.
 - It has no network access and runs as your user, not as root.
+
+## License
+
+[MIT](LICENSE)
